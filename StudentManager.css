@@ -1,0 +1,89 @@
+.container {
+  width: 650px;
+  margin: 40px auto;
+  text-align: center;
+  font-family: Arial;
+}
+
+.form input {
+  padding: 8px;
+  margin: 5px;
+  width: 140px;
+}
+
+.form button {
+  padding: 8px 15px;
+  margin-left: 8px;
+  background-color: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background-color: darkgreen;
+}
+
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+table, th, td {
+  border: 1px solid #ccc;
+}
+
+th {
+  background-color: #f4f4f4;
+  padding: 10px;
+}
+
+td {
+  padding: 8px;
+}
+
+.deleteBtn {
+  background-color: red;
+  color: white;
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.deleteBtn:hover {
+  background-color: darkred;
+}
+
+.editBtn {
+  background-color: #2196F3;
+  color: white;
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.editBtn:hover {
+  background-color: #1565C0;
+}
+
+.cancelBtn {
+  background-color: #888 !important;
+}
+
+.cancelBtn:hover {
+  background-color: #555 !important;
+}
+
+.empty {
+  margin-top: 20px;
+  font-weight: bold;
+  color: gray;
+}
+
+.errorMsg {
+  color: red;
+  font-weight: bold;
+  margin-top: 8px;
+}

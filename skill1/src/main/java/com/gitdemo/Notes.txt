@@ -1,0 +1,8 @@
+SKILL-1 Notes
+=============
+- git init       : Initialize a new repository
+- git add .      : Stage all changes
+- git commit -m  : Save a snapshot
+- git branch     : List/create branches
+- git merge      : Merge branches into current
+- git push       : Upload to GitHub

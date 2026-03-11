@@ -1,0 +1,11 @@
+Git Skill 1 - Notes
+====================
+- git init        : Initialize a new repository
+- git status      : Check current state of files
+- git add .       : Stage all changes
+- git commit -m   : Save a snapshot with a message
+- git branch      : Create or list branches
+- git checkout    : Switch between branches
+- git merge       : Merge a branch into current
+- git push        : Upload code to GitHub
+- git log         : View commit history
